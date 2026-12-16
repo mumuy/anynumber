@@ -1,5 +1,5 @@
 import {toValueString} from './format.js';
-import {doAction} from './action.js';
+import {doAction} from './core.js';
 
 // 解析表达式
 export function parser(expression){

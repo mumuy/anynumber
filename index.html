@@ -175,6 +175,42 @@
                                             <span class="subtitle">pow()</span>
                                         </a>
                                     </li>
+                                    <li>
+                                        <a href="#compare">
+                                            <span class="title">比较运算</span>
+                                            <span class="subtitle">compare()</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#equals">
+                                            <span class="title">是否相等</span>
+                                            <span class="subtitle">equals()</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#greater">
+                                            <span class="title">是否大于</span>
+                                            <span class="subtitle">greater()</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#less">
+                                            <span class="title">是否小于</span>
+                                            <span class="subtitle">less()</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#greaterOrEquals">
+                                            <span class="title">是否大于等于</span>
+                                            <span class="subtitle">greaterOrEquals()</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#lessOrEquals">
+                                            <span class="title">是否小于等于</span>
+                                            <span class="subtitle">lessOrEquals()</span>
+                                        </a>
+                                    </li>
                                 </ul>
                             </div>
                         </section>
@@ -322,6 +358,67 @@
                             <div class="bd">
                                 <p>运行：AnyNumber('10').pow('2').value</p>
                                 <p>返回：'100'</p>
+                            </div>
+                        </section>
+                        <section id="compare" class="mod-panel">
+                            <div class="hd">
+                                <h3 class="title">比较运算</h3>
+                                <p class="subtitle">compare()</p>
+                            </div>
+                            <div class="bd">
+                                <p>大于返回1，小于返回-1，相等返回0，大数比较不丢精度</p>
+                                <p>运行：AnyNumber('5').compare('3')</p>
+                                <p>返回：1</p>
+                            </div>
+                        </section>
+                        <section id="equals" class="mod-panel">
+                            <div class="hd">
+                                <h3 class="title">是否相等</h3>
+                                <p class="subtitle">equals()</p>
+                            </div>
+                            <div class="bd">
+                                <p>运行：AnyNumber('0.1').add('0.2').equals('0.3')</p>
+                                <p>返回：true</p>
+                            </div>
+                        </section>
+                        <section id="greater" class="mod-panel">
+                            <div class="hd">
+                                <h3 class="title">是否大于</h3>
+                                <p class="subtitle">greater()</p>
+                            </div>
+                            <div class="bd">
+                                <p>运行：AnyNumber('10').greater('9')</p>
+                                <p>返回：true</p>
+                            </div>
+                        </section>
+                        <section id="less" class="mod-panel">
+                            <div class="hd">
+                                <h3 class="title">是否小于</h3>
+                                <p class="subtitle">less()</p>
+                            </div>
+                            <div class="bd">
+                                <p>运行：AnyNumber('-1').less('0')</p>
+                                <p>返回：true</p>
+                            </div>
+                        </section>
+                        <section id="greaterOrEquals" class="mod-panel">
+                            <div class="hd">
+                                <h3 class="title">是否大于等于</h3>
+                                <p class="subtitle">greaterOrEquals()</p>
+                            </div>
+                            <div class="bd">
+                                <p>运行：AnyNumber('5').greaterOrEquals('5')</p>
+                                <p>返回：true</p>
+                            </div>
+                        </section>
+                        <section id="lessOrEquals" class="mod-panel">
+                            <div class="hd">
+                                <h3 class="title">是否小于等于</h3>
+                                <p class="subtitle">lessOrEquals()</p>
+                            </div>
+                            <div class="bd">
+                                <p>运行：AnyNumber('5').lessOrEquals('6')</p>
+                                <p>返回：true</p>
                             </div>
                         </section>
                     </main>

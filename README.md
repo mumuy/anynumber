@@ -86,3 +86,40 @@ var AnyNumber = require("anynumber");
 运行：AnyNumber('10').pow('2').value
 // => '100'
 ```
+
+## compare() 比较运算
+返回 `1`（大于）、`-1`（小于）、`0`（相等），大数比较不丢精度。
+```js
+运行：AnyNumber('5').compare('3')
+// => 1
+```
+
+## equals() 是否相等
+```js
+运行：AnyNumber('0.1').add('0.2').equals('0.3')
+// => true
+```
+
+## greater() 是否大于
+```js
+运行：AnyNumber('10').greater('9')
+// => true
+```
+
+## less() 是否小于
+```js
+运行：AnyNumber('-1').less('0')
+// => true
+```
+
+## greaterOrEquals() 是否大于等于
+```js
+运行：AnyNumber('5').greaterOrEquals('5')
+// => true
+```
+
+## lessOrEquals() 是否小于等于
+```js
+运行：AnyNumber('5').lessOrEquals('6')
+// => true
+```
