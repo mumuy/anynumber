@@ -6,3 +6,6 @@ node_modules/*
 /node_modules
 
 pnpm-lock.yaml
+
+# dist 由 GitHub Actions 构建并部署，不再纳入版本库
+/dist
